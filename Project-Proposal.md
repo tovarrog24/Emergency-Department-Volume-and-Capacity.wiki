@@ -26,3 +26,9 @@ Found and in data.gov by Anthony Tovar under the name of "Emergency Department V
 3. Classifying important hospitals in a given county to see where funding should go in the event of an emergency.
 4. Predicting the traffic of a hospital based on licensed bed size and location.
 5. Predicting which hospitals will need more emergency department stations based on location, traffic, and if the hospital is in a primary health care shortage area or a mental health shortage area.
+
+**References:**
+1. https://onlinelibrary.wiley.com/doi/full/10.1111/j.1553-2712.2009.00550.x
+2. https://www.ppic.org/wp-content/uploads/CC_808SMCC.pdf
+3. https://assets.cureus.com/uploads/original_article/pdf/286344/20240924-306474-lh46i.pdf
+4. https://www.sciencedirect.com/science/article/pii/S0196064404013150?casa_token=bhW3KejrT_kAAAAA:xkfAVjDFwUvcgms2wkhTo8Ubfo0_ZPZR9SpEjoDlRHi6wnMlujX2kWGT5iVIc75xWb2Bt2zG1LU
